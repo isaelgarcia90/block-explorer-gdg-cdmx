@@ -18,12 +18,14 @@ Este repositorio contiene la guía y los prompts actualizados para construir una
 
 Puedes completar este taller de dos formas:
 
-*   **Opción A (Recomendada para publicar tu app):** Reclama tus créditos patrocinados en los enlaces del evento (válidos el 27/11/2026 de 17:00 a 05:00 hrs):
-    *   **Enlace principal:** https://g.dev/credits/gdg-cdmx-6
-    *   **Enlace de respaldo:** https://g.dev/credits/gdg-cdmx-6-bkp
+*   **Opción A (Recomendada para publicar tu app):** Reclama tus créditos patrocinados en los enlaces del evento:
+    *   **¿Cómo canjear tus créditos de Google Cloud Platform?:** [Guía en PDF](https://drive.google.com/file/d/1EYj9iS8qQwzBsFGQB-3mmuf9_qKDKZHW/view)
+    *   **Enlace principal (válido el 09/12/2026 de 7:00 a 19:00 hrs):** https://g.dev/credits/gdg-cdmx-5
+    *   **Enlace post-evento (válido del 09/12/2026 a las 19:00 hrs al 10/12/2026 a las 7:00 hrs):** https://g.dev/credits/devfest-cdmx-3
     *   **¿Para qué se usan los créditos?** Principalmente para cubrir los costos de infraestructura al desplegar tu aplicación terminada en internet utilizando **Cloud Run**.
     *   ⚠️ **AI Studio, GCP y el "Muro" de la Tarjeta:** Es vital entender que AI Studio y Google Cloud (GCP) manejan la facturación por separado. Al reclamar los créditos en los enlaces, estos se abonan a tu perfil de inmediato. Sin embargo, **esto no elimina mágicamente los límites de cuota (Rate Limits) de Gemini en AI Studio**. Para levantar esos límites o para usar Cloud Run, necesitas vincular tu proyecto a una cuenta de facturación activa en modo "Pay-as-you-go". Es precisamente en ese paso de habilitación donde Google pone el muro y te exige ingresar una tarjeta bancaria (solo como verificación de identidad). El consumo se descontará de tus créditos, no de tu banco.
-    *   🎁 **Bono de Bienvenida de $300 USD:** Como dato extra, si es la primera vez que configuras una cuenta de facturación en Google Cloud con tu correo de Gmail, la plataforma te otorgará automáticamente un bono de $300 USD en créditos iniciales (válidos por 90 días). Si decides ingresar tu tarjeta, este saldo se sumará a los créditos del evento, dándote un margen enorme para experimentar sin riesgo de cobros reales.
+    *   🎁 **Bono de Bienvenida de $300 USD en GCP:** Como dato extra, si es la primera vez que configuras una cuenta de facturación en Google Cloud con tu correo de Gmail, la plataforma te otorgará automáticamente un bono de $300 USD en créditos iniciales (válidos por 90 días). Si decides ingresar tu tarjeta, este saldo se sumará a los créditos del evento, dándote un margen enorme para experimentar sin riesgo de cobros reales.
+    *   **Video Tutorial:** [¿Cómo obtener el bono de bienvenida de $300 USD en GCP?](https://www.youtube.com/watch?v=VuEv9cMYWqs)
 
 *   **Opción B (Entorno Local - Sin Tarjeta):** Si no deseas ingresar una tarjeta bancaria hoy, puedes hacer todo el taller usando el entorno gratuito ("Free Option" / Demo Key).
     *   Podrás escribir todo el código, consultar la IA, cargar los mapas y probar el juego funcional dentro de tu editor (manteniéndote en los límites del Free Tier), pero **no podrás publicar la aplicación en internet** al finalizar el taller.

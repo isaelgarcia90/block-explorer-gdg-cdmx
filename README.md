@@ -1,6 +1,6 @@
 # 🗺️ Block Explorer
 # Construye con Google Maps Platform e Inteligencia Artificial
-**Codelab en vivo · GDG CDMX & Devin Community CDMX**
+**Codelab en vivo · Google Developer Group CDMX**
 
 > 📖 **Codelab oficial de Google:** [Build with Google Maps Platform and AI](https://codelabs.developers.google.com/codelabs/cloud-run/build-with-google-maps-platform-and-ai)
 
@@ -141,7 +141,7 @@ Bilingual Support (ES / EN): Localize all quiz UI labels, categories, and Gemini
 > *   **🚨 La "Alucinación Geográfica" (El problema):** Notarás que aunque activemos el *Grounding*, el modelo puede arrojarte resultados a varios kilómetros de distancia del lugar que se busca explorar. Esto ocurre porque los LLMs no son mapas, buscan texto (semántica) en lugar de medir distancias físicas (geometría). Si buscas una calle residencial o poco turística, la IA no encontrará artículos de trivia al respecto; para no fallar, expandirá silenciosamente su radio de búsqueda hasta encontrar lugares famosos, priorizando darte un dato real sobre respetar lugares cercanos a tu lugar de interés.
 
 ```text
-Add a toggle to make the quiz more difficult. Call this "Hyperlocal mode". When enabled, use the Google Maps Grounding Lite service with the Gemini API to fetch more local data, making the quiz more difficult.
+Add a toggle to make the quiz more difficult. Call this "Hyperlocal mode". When enabled, use Google Maps Platform's Maps Experience agent tools service (formerly Maps Grounding Lite, MCP server at https://mapstools.googleapis.com/mcp) with the Gemini API to fetch more local data, making the quiz more difficult.
 
 Add information for the user so they know that Hyperlocal Mode is more difficult and how it works.
 
